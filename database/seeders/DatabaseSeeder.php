@@ -249,5 +249,7 @@ Staff: visit-facing records and appointment updates."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
